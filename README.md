@@ -25,3 +25,9 @@ User stories can be checked [here](documentation/user_stories/user_stories_to_do
 ![to do list design](documentation/design/to_do_list_designs.png)
 
 If you want to check indivisual design please click [here](documentation/design/design.md)
+
+### Datase -Design
+for this project three tables have been desgined.You can find the data type for each field [hre](documentation/database_design/database_design%20-%20tables.pdf)
+
+ERD Schema
+![Database Schema](documentation/database_design/todo_list_database_relations.webp)
