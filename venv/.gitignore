@@ -1,0 +1,12 @@
+#Ignore the virtual evironment folder
+venv/
+
+#Ignore file for environmetn variables
+.env
+
+
+# temporary files from python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
